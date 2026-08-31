@@ -1,0 +1,16 @@
+{
+    "name": "Test",
+    "goal": "Learn Python",
+    "experience_level": "Beginner",
+    "learning_style": "Videos + Practical Projects",
+    "time_commitment": 5,
+    "skills": {
+        "Python": 0.0
+    },
+    "target_skills": [
+        "Python"
+    ],
+    "completed_modules": [],
+    "roadmap": [],
+    "onboarding_completed": true
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "py-01",
+    "title": "Python for Everybody Specialization",
+    "provider": "Coursera / University of Michigan",
+    "type": "Course",
+    "difficulty": "Beginner",
+    "duration_hours": 48,
+    "skills": ["Python", "Programming Basics", "Data Structures", "Databases"],
+    "description": "A comprehensive introduction to programming using Python. Covers basic programming syntax, data structures, database operations, and web data scraping.",
+    "url": "https://www.coursera.org/specializations/python"
+  },
+  {
+    "id": "py-02",
+    "title": "CS50's Introduction to Programming with Python",
+    "provider": "Harvard University / edX",
+    "type": "Course",
+    "difficulty": "Beginner",
+    "duration_hours": 30,
+    "skills": ["Python", "Problem Solving", "Object-Oriented Programming", "Testing"],
+    "description": "An introduction to programming using Python, focusing on computational thinking and hands-on coding exercises. Covers loops, functions, OOP, and libraries.",
+    "url": "https://cs50.harvard.edu/python/"
+  },
+  {
+    "id": "web-01",
+    "title": "Responsive Web Design Certification",
+    "provider": "freeCodeCamp",
+    "type": "Course",
+    "difficulty": "Beginner",
+    "duration_hours": 300,
+    "skills": ["HTML", "CSS", "Responsive Design", "Flexbox", "CSS Grid"],
+    "description": "Learn the languages that developers use to build webpages: HTML (Hypertext Markup Language) for content, and CSS (Cascading Style Sheets) for design.",
+    "url": "https://www.freecodecamp.org/learn/responsive-web-design/"
+  },
+  {
+    "id": "web-02",
+    "title": "JavaScript Algorithms and Data Structures",
+    "provider": "freeCodeCamp",
+    "type": "Course",
+    "difficulty": "Beginner",
+    "duration_hours": 300,
+    "skills": ["JavaScript", "Algorithms", "Object-Oriented Programming", "Functional Programming"],
+    "description": "Learn the fundamentals of JavaScript, including variables, arrays, objects, functions, loops, and basic algorithms.",
+    "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
+  },
+  {
+    "id": "web-03",
+    "title": "The Complete React Developer Course",
+    "provider": "Udemy",
+    "type": "Course",
+    "difficulty": "Intermediate",
+    "duration_hours": 40,
+    "skills": ["React", "Redux", "React Hooks", "Webpack", "React Router"],
+    "description": "Build real-world React web applications from scratch. Covers React components, state, hooks, styling, routing, and deployment.",
+    "url": "https://www.udemy.com/course/react-2nd-edition/"
+  },
+  {
+    "id": "ds-01",
+    "title": "Applied Data Science with Python Specialization",
+    "provider": "Coursera / University of Michigan",
+    "type": "Course",
+    "difficulty": "Intermediate",
+    "duration_hours": 80,
+    "skills": ["Python", "Pandas", "Matplotlib", "Data Visualization", "Machine Learning", "Text Mining"],
+    "description": "Learn to apply data science methods using the pandas, matplotlib, and scikit-learn libraries. Covers data cleaning, visualization, and basic machine learning.",
+    "url": "https://www.coursera.org/specializations/data-science-python"
+  },
+  {
+    "id": "ds-02",
+    "title": "Data Analysis with Python",
+    "provider": "freeCodeCamp",
+    "type": "Course",
+    "difficulty": "Beginner",
+    "duration_hours": 20,
+    "skills": ["Python", "Numpy", "Pandas", "Matplotlib", "Seaborn", "Jupyter Notebooks"],
+    "description": "Learn how to read data from various sources, clean it, analyze it, and build charts using the most popular Python libraries.",
+    "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
+  },
+  {
+    "id": "ml-01",
+    "title": "Machine Learning Specialization",
+    "provider": "DeepLearning.AI / Stanford / Andrew Ng",
+    "type": "Course",
+    "difficulty": "Beginner",
+    "duration_hours": 60,
+    "skills": ["Machine Learning", "Supervised Learning", "Unsupervised Learning", "Neural Networks", "Linear Regression", "Logistic Regression"],
+    "description": "A foundational program by AI pioneer Andrew Ng. Covers supervised learning (regression and classification), unsupervised learning (clustering, anomaly detection, recommender systems), and practical ML advice.",
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction"
+  },
+  {
+    "id": "ml-02",
+    "title": "Deep Learning Specialization",
+    "provider": "DeepLearning.AI / Andrew Ng",
+    "type": "Course",
+    "difficulty": "Intermediate",
+    "duration_hours": 80,
+    "skills": ["Deep Learning", "Neural Networks", "TensorFlow", "Convolutional Networks (CNN)", "Recurrent Networks (RNN)", "Hyperparameter Tuning"],
+    "description": "Master the fundamentals of Deep Learning. Build and train deep neural networks, optimize hyper-parameters, apply CNNs to visual tasks, and apply RNNs/LSTMs to natural language processing.",
+    "url": "https://www.coursera.org/specializations/deep-learning"
+  },
+  {
+    "id": "ml-03",
+    "title": "Hugging Face NLP Course",
+    "provider": "Hugging Face",
+    "type": "Course",
+    "difficulty": "Intermediate",
+    "duration_hours": 25,
+    "skills": ["Natural Language Processing", "Transformers", "BERT", "GPT", "PyTorch", "TensorFlow"],
+    "description": "Learn how to solve Natural Language Processing problems using the Transformers library. Covers model fine-tuning, tokenization, dataset pipelines, and deploying NLP models.",
+    "url": "https://huggingface.co/learn/nlp-course"
+  },
+  {
+    "id": "dsa-01",
+    "title": "Algorithms, Part I",
+    "provider": "Coursera / Princeton University",
+    "type": "Course",
+    "difficulty": "Intermediate",
+    "duration_hours": 30,
+    "skills": ["Algorithms", "Data Structures", "Sorting", "Searching", "Java"],
+    "description": "Covers elementary data structures, sorting, and searching algorithms. Focuses on performance analysis and real-world implementations.",
+    "url": "https://www.coursera.org/learn/algorithms-part1"
+  },
+  {
+    "id": "proj-01",
+    "title": "Personal Portfolio Website",
+    "provider": "Project Idea",
+    "type": "Project",
+    "difficulty": "Beginner",
+    "duration_hours": 15,
+    "skills": ["HTML", "CSS", "Web Hosting", "Git"],
+    "description": "Build a responsive personal website containing an about page, project showcases, and a contact form. Host it publicly using GitHub Pages or Vercel.",
+    "url": "https://www.freecodecamp.org/news/how-to-build-a-portfolio-website-from-scratch/"
+  },
+  {
+    "id": "proj-02",
+    "title": "Interactive Weather Dashboard",
+    "provider": "Project Idea",
+    "type": "Project",
+    "difficulty": "Intermediate",
+    "duration_hours": 20,
+    "skills": ["JavaScript", "React", "REST APIs", "JSON", "State Management"],
+    "description": "Create a React-based single-page application that queries a public weather API (like OpenWeatherMap) to display current forecasts and interactive charts of temperature trends.",
+    "url": "https://dev.to/jodysmith/build-a-weather-app-with-react-378p"
+  },
+  {
+    "id": "proj-03",
+    "title": "House Price Prediction Model",
+    "provider": "Project Idea",
+    "type": "Project",
+    "difficulty": "Beginner",
+    "duration_hours": 15,
+    "skills": ["Python", "Pandas", "Scikit-Learn", "Regression", "Data Cleaning"],
+    "description": "Build a machine learning regression model to predict housing prices based on features such as square footage, location, and rooms. Use a popular dataset from Kaggle (Ames Housing or Boston).",
+    "url": "https://www.kaggle.com/c/house-prices-advanced-regression-techniques"
+  },
+  {
+    "id": "proj-04",
+    "title": "Image Classifier with CNN",
+    "provider": "Project Idea",
+    "type": "Project",
+    "difficulty": "Intermediate",
+    "duration_hours": 25,
+    "skills": ["Python", "Deep Learning", "Convolutional Networks", "PyTorch", "TensorFlow"],
+    "description": "Build, train, and validate a Convolutional Neural Network (CNN) to classify images (e.g., Cats vs Dogs or CIFAR-10) using PyTorch or TensorFlow. Achieve at least 85% validation accuracy.",
+    "url": "https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html"
+  },
+  {
+    "id": "proj-05",
+    "title": "REST API with Node.js and Express",
+    "provider": "Project Idea",
+    "type": "Project",
+    "difficulty": "Intermediate",
+    "duration_hours": 18,
+    "skills": ["Node.js", "Express", "REST APIs", "MongoDB", "Authentication"],
+    "description": "Design and build a secure backend REST API with endpoints to handle user registration, login, and CRUD operations for a task management application. Secure routes with JWT tokens.",
+    "url": "https://dev.to/danielcruger/how-to-build-a-restful-api-with-node-js-and-express-570"
+  },
+  {
+    "id": "proj-06",
+    "title": "Custom Fine-tuned LLM Chatbot",
+    "provider": "Project Idea",
+    "type": "Project",
+    "difficulty": "Advanced",
+    "duration_hours": 35,
+    "skills": ["Python", "Large Language Models", "Fine-tuning", "Hugging Face", "LoRA/QLoRA"],
+    "description": "Fine-tune a smaller open-weight LLM (like Llama-3-8B or Mistral-7B) on a specific niche dataset (e.g., medical advice, legal Q&A) using QLoRA. Build a simple web UI to interact with the model.",
+    "url": "https://huggingface.co/blog/gemma-peft"
+  }
+]
